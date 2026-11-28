@@ -1,5 +1,5 @@
 // Service worker — Mes Recettes (fonctionne hors-ligne)
-var VERSION = 'recettes-v1';
+var VERSION = 'recettes-v3';
 var CORE = [
   './',
   './index.html',
